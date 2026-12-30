@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shiuly 🌸</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;overflow-x:hidden;background:linear-gradient(135deg,#100b2e,#32104d,#761c60);color:white;font-family:'Hind Siliguri',sans-serif;text-align:center}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+.star{position:absolute;background:white;border-radius:50%;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{from{opacity:.2;transform:scale(.7)}to{opacity:1;transform:scale(1.5)}}
+.container{position:relative;z-index:2;width:100%;max-width:850px;margin:auto;padding:65px 20px}
+.flower{font-size:85px;display:inline-block;animation:bloom 3s ease-in-out infinite alternate;filter:drop-shadow(0 0 25px #ff80c8)}
+@keyframes bloom{from{transform:scale(.8) rotate(-12deg)}to{transform:scale(1.15) rotate(12deg)}}
+h1{font-size:clamp(35px,8vw,65px);font-family:'Dancing Script',cursive;color:#ffb6df;text-shadow:0 0 25px #ff40aa;margin:20px 0;animation:glow 2s infinite alternate}
+@keyframes glow{from{text-shadow:0 0 10px #ff40aa}to{text-shadow:0 0 35px #ff8acb,0 0 60px #ff40aa}}
+.subtitle{font-size:19px;color:#ffe3f5;line-height:2}
+.card{margin:35px auto;padding:35px 25px;max-width:650px;border:1px solid rgba(255,255,255,.25);border-radius:25px;background:rgba(255,255,255,.09);backdrop-filter:blur(15px);box-shadow:0 0 35px rgba(255,80,180,.2);transition:.5s}
+.card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 0 45px rgba(255,80,180,.5)}
+.card h2{color:#ffaddc;margin-bottom:20px;font-size:27px}
+.message{font-size:18px;line-height:2.1;color:#fff1fa}
+.buttons{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:35px}
+button{width:min(100%,340px);padding:17px 25px;border:1px solid rgba(255,255,255,.3);border-radius:50px;background:linear-gradient(90deg,#ff3d9a,#a832d5);color:white;font-size:18px;font-family:inherit;font-weight:600;cursor:pointer;box-shadow:0 5px 25px rgba(255,50,150,.35);transition:.35s}
+button:hover{transform:scale(1.08);box-shadow:0 0 35px #ff5bbd}
+.hidden{display:none}
+#letter{animation:appear .9s ease}
+@keyframes appear{from{opacity:0;transform:translateY(40px) scale(.9)}to{opacity:1;transform:translateY(0) scale(1)}}
+.falling{position:fixed;top:-30px;z-index:1;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+footer{margin-top:55px;color:#ffc8e8;font-size:15px}
+#surprise{margin-top:25px;font-size:25px;color:#ffb7e1;animation:appear 1s ease}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<main class="container">
+
+<div class="flower">🌼</div>
+
+<h1>Happy Birthday Shiuly!</h1>
+
+<p class="subtitle">
+আজকের দিনটা শুধু তোমার জন্য। ❤️<br>
+A little surprise made with love.
+</p>
+
+<section class="card">
+<h2>🌸 প্রিয় Shiuly 🌸</h2>
+
+<p class="message">
+শুভ জন্মদিন, পৃথিবীলোকের এক ফুটন্ত চন্দ্রমল্লিকা।
+পৃথিবীর সব সৌন্দর্য যেন তোমার হাসির কাছে
+হার মেনে যায়।
+
+<br><br>
+
+তোমার জীবনের প্রতিটি সকাল হোক নতুন আশার,
+প্রতিটি বিকেল হোক আনন্দের,
+আর প্রতিটি রাত হোক প্রশান্তির।
+
+<br><br>
+
+তোমার স্বপ্নগুলো একে একে পূরণ হোক।
+জীবনের প্রতিটি পথে ছড়িয়ে পড়ুক
+সুখ, ভালোবাসা আর অসংখ্য সুন্দর মুহূর্ত।
+
+<br><br>
+
+সবসময় এমনই সুন্দর থেকো,
+নিজের মতো করে হাসতে থেকো।
+
+<br><br>
+
+<b>Happy Birthday, Shiuly! 💗</b>
+</p>
+</section>
+
+<div class="buttons">
+<button onclick="showLetter()">💌 Open Your Special Letter</button>
+<button onclick="flowerRain()">🌸 Make It Rain Flowers</button>
+<button onclick="celebrate()">🎉 Birthday Celebration!</button>
+</div>
+
+<section id="letter" class="card hidden">
+<h2>💌 A Little Letter For You</h2>
+
+<p class="message">
+কিছু মানুষ জীবনে আসে,
+যারা নিজেদের অজান্তেই
+চারপাশটা সুন্দর করে তোলে।
+
+<br><br>
+
+তুমি তেমনই একজন।
+
+<br><br>
+
+তোমার জীবনে কখনো আনন্দের
+অভাব না হোক।
+মন খারাপের দিনগুলো খুব দ্রুত
+কেটে যাক।
+
+<br><br>
+
+তোমার জন্য রইল এক আকাশ
+শুভকামনা এবং এক সমুদ্র ভালোবাসা।
+
+<br><br>
+
+<b>Stay Blessed, Stay Beautiful! 🌷</b>
+</p>
+</section>
+
+<div id="surprise"></div>
+
+<footer>
+Made with ❤️ Just for Shiuly<br>
+A little birthday surprise ✨
+</footer>
+
+</main>
+
+<script>
+const stars=document.getElementById("stars");
+
+for(let i=0;i<100;i++){
+const star=document.createElement("div");
+star.className="star";
+star.style.left=Math.random()*100+"%";
+star.style.top=Math.random()*100+"%";
+const size=Math.random()*3+1;
+star.style.width=size+"px";
+star.style.height=size+"px";
+star.style.animationDelay=Math.random()*3+"s";
+stars.appendChild(star);
+}
+
+function flowerRain(){
+const flowers=["🌸","🌼","🌷","💗","✨"];
+
+for(let i=0;i<45;i++){
+const item=document.createElement("div");
+item.className="falling";
+item.innerHTML=flowers[Math.floor(Math.random()*flowers.length)];
+item.style.left=Math.random()*100+"vw";
+item.style.fontSize=(Math.random()*22+15)+"px";
+item.style.animationDuration=(Math.random()*4+3)+"s";
+document.body.appendChild(item);
+setTimeout(()=>item.remove(),7500);
+}
+}
+
+function showLetter(){
+const letter=document.getElementById("letter");
+letter.classList.remove("hidden");
+letter.scrollIntoView({behavior:"smooth",block:"center"});
+flowerRain();
+}
+
+function celebrate(){
+const surprise=document.getElementById("surprise");
+surprise.innerHTML="🎂 Happy Birthday Shiuly! 🎂<br>🌸 May your life bloom forever! 🌸";
+flowerRain();
+for(let i=0;i<3;i++){
+setTimeout(flowerRain,i*700);
+}
+}
+
+setTimeout(flowerRain,1200);
+</script>
+
+</body>
+</html>
